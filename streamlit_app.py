@@ -79,8 +79,8 @@ def encode_choice(column, answer):
 
 
 # ------------------------------- Page -------------------------------
-st.set_page_config(page_title="Student stress check", page_icon="🧠")
-st.title("Student stress check")
+st.set_page_config(page_title="Student stress prediction", page_icon="🧠")
+st.title("Student stress prediction")
 st.write("Answer 11 quick questions. The model estimates your stress level.")
 
 with st.form("stress_form"):
